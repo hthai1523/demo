@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta property="og:title" content="Tải app XYZ ngay 🚀" />
+  <meta property="og:description" content="App cực hay, click để tải" />
+  <meta property="og:image" content="https://picsum.photos/1200/630" />
+</head>
+
+<body>
+  <script>
+    const isIOS = /iPhone|iPad/i.test(navigator.userAgent);
+    const isAndroid = /Android/i.test(navigator.userAgent);
+
+    if (isIOS) {
+      window.location.href = "https://apps.apple.com/app/id284882215"; // ví dụ Facebook
+    } else if (isAndroid) {
+      window.location.href =
+        "https://play.google.com/store/apps/details?id=com.facebook.katana";
+    } else {
+      window.location.href = "https://facebook.com";
+    }
+  </script>
+</body>
+
+</html>
